@@ -1,3 +1,9 @@
+## important links:
+
+[source repo](https://github.com/FullstackAcademy/javascript-intro.git)
+
+---
+
 # JavaScript Intro
 
 ## Instructions
